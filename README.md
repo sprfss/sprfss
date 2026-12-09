@@ -12,8 +12,8 @@
     <td width="80%" align="left">
       <h2 align="center">🤝🏼</h2>
       <p>Estudio <b>desarrollo web</b> con intereses en todos los campos del mundo IT. <br>
-         En el pasado estudié Ingeniería Electrónica y Automática.</p>
-      <p>Me apasiona lo que hago 🫀</p>
+      </p>
+      <p>Pasión por lo que hago 🫀</p>
     </td>
   </tr>
 </table>
